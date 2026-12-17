@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What revenue was reported for 2025?",
+    "expected_answer": "42 million euros",
+    "expected_document": "sample_annual_report.pdf",
+    "expected_page": 1
+  },
+  {
+    "question": "What is identified as a key risk?",
+    "expected_answer": "customer security",
+    "expected_document": "sample_annual_report.pdf",
+    "expected_page": 1
+  }
+]
